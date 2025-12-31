@@ -1,0 +1,496 @@
+{
+  "HomePage": {
+    "title": "Hello world!"
+  },
+  "AuthPage": {
+    "welcomeBack": "Welcome back",
+    "loginDescription": "Log in to your account to continue",
+    "email": "Email",
+    "phone": "Phone",
+    "emailAddress": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "phoneNumber": "Phone Number",
+    "phonePlaceholder": "+1 (555) 000-0000",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "name": "Full Name",
+    "namePlaceholder": "John Doe",
+    "reset": "Reset",
+    "signIn": "Log In",
+    "login-button": "Log In",
+    "signUp": "Sign Up",
+    "signup-button": "Sign Up",
+    "signupTitle": "Create your account",
+    "signupDescription": "Sign up to continue",
+    "loginSubmitted": "Login Submitted",
+    "signupSubmitted": "Signup Submitted",
+    "logoAlt": "Logo",
+    "emailOrPhoneRequired": "Email or Phone is required",
+    "invalidEmail": "Invalid email format",
+    "invalidPhone": "Invalid phone format",
+    "passwordMin": "Password must be at least {count} characters",
+    "passwordsMustMatch": "Passwords must match",
+    "nameRequired": "Name is required",
+    "switchToSignup": "Don't have an account? Sign up",
+    "switchToLogin": "Already have an account? Log in",
+    "forgotPassword": "Forgot password?",
+    "forgotTitle": "Reset your password",
+    "forgotDescription": "Enter your email or phone and we'll send you a reset link.",
+    "sendReset": "Send reset link",
+    "resetLinkSent": "Password reset link has been sent",
+    "resetPasswordTitle": "Reset your password",
+    "resetPasswordDescription": "Enter your new password below.",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter your new password",
+    "confirmNewPassword": "Confirm New Password",
+    "confirmNewPasswordPlaceholder": "Re-enter your new password",
+    "resetPasswordButton": "Reset Password",
+    "passwordResetSuccess": "Password has been reset successfully",
+    "otpLabel": "Enter verification code",
+    "otpInvalid": "OTP must be 6 digits",
+    "otpSubmitted": "OTP verified successfully",
+    "otpSent": "OTP sent successfully",
+    "otpVerified": "OTP verified successfully",
+    "loginSuccess": "Login successful",
+    "signupSuccess": "Signup successful",
+    "invalidToken": "Invalid or expired token",
+    "verifyingToken": "Verifying reset token...",
+    "resetLinkError": "Failed to send reset link",
+    "verifyOtp": "Verify OTP",
+    "backToLogin": "Back to login",
+    "backToSignup": "Back to signup",
+    "age": "Age",
+    "agePlaceholder": "Enter your age",
+    "ageRequired": "Age is required",
+    "ageInvalid": "Age must be a valid number",
+    "ageMin": "Age must be at least 1",
+    "ageMax": "Age must be less than 150",
+    "gender": "Gender",
+    "genderPlaceholder": "Select gender",
+    "genderRequired": "Gender is required",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "loginFailed": "Login failed",
+    "otpVerificationFailed": "OTP verification failed",
+    "signupFailed": "Signup failed",
+    "passwordResetFailed": "Failed to reset password",
+    "internal_error": "Something went wrong on our side. Please try again.",
+    "validation_error": "Invalid data provided. Please fix the errors and try again.",
+    "user_details_success": "User details fetched successfully.",
+    "signup_success": "Signup successful. Please verify your account.",
+    "email_taken": "This email is already in use.",
+    "phone_taken": "This phone number is already in use.",
+    "too_many_otp_requests": "Too many OTP requests. Please wait before trying again.",
+    "login_success": "Login successful.",
+    "logout_success": "Logged out successfully.",
+    "otp_verified": "OTP verified successfully.",
+    "invalid_credentials": "Incorrect Credentials.",
+    "account_not_verified": "Your account is not verified. Please verify first.",
+    "otp_failed": "The OTP you entered is incorrect.",
+    "invalid_otp": "The OTP you entered is invalid.",
+    "otp_expired": "Your OTP has expired. Please request a new one.",
+    "reset_link_sent": "Password reset link sent successfully.",
+    "not_allowed": "You are not allowed to perform this action. Please contact the administrator.",
+    "token_verified": "Reset token verified successfully.",
+    "invalid_token": "This reset token is invalid or has expired.",
+    "password_reset_success": "Password has been reset successfully.",
+    "reset_link_sent_title": "Password reset link sent",
+    "reset_link_sent_description": "We have sent a secure reset link to {identifier}. Please check your inbox.",
+    "reset_link_sent_go_to_login": "Go to login",
+    "reset_link_sent_create_account": "Create a new account",
+    "genderOptions": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    }
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome",
+    "userInfo": "User Information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "role": "Role",
+    "age": "Age",
+    "gender": "Gender",
+    "verified": "Verified",
+    "yes": "Yes",
+    "no": "No",
+    "quickActions": "Quick Actions",
+    "quickActionsDescription": "Access frequently used features and shortcuts",
+    "recentActivity": "Recent Activity",
+    "recentActivityDescription": "View your latest actions and updates",
+    "statistics": "Statistics",
+    "statisticsDescription": "Overview of your account metrics and data",
+    "logout": "Logout",
+    "personalInfo": {
+      "nameRequired": "Name is required",
+      "genderRequired": "Gender is required",
+      "ageRequired": "Age is required",
+      "ageMustBeNumber": "Age must be a number",
+      "ageRange": "Age must be between 1 and 150"
+    },
+    "profile": {
+      "title": "Personal Information",
+      "description": "Update your basic information",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "genderLabel": "Gender",
+      "genderPlaceholder": "Select gender",
+      "ageLabel": "Age",
+      "agePlaceholder": "Enter your age",
+      "save": "Save Changes",
+      "genderOptions": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "update_profile_success": "Profile updated successfully.",
+      "update_profile_failed": "Failed to update profile. Please try again.",
+      "unauthorized": "You are not authorized to perform this action.",
+      "internal_error": "Something went wrong on our side. Please try again.",
+      "validation_error": "Invalid data provided. Please fix the errors and try again."
+    },
+    "profilePicture": {
+      "cardTitle": "Profile Picture",
+      "cardDescription": "Update your profile photo",
+      "uploadButton": "Upload New Photo",
+      "dialogTitle": "Upload Profile Picture",
+      "chooseImage": "Choose Image",
+      "upload": "Upload",
+      "uploading": "Uploading… {progress}%",
+      "cancel": "Cancel",
+      "maxSizeNote": "Max 5MB. Recommended 400×400px",
+      "fileTooLarge": "File size exceeds 5MB limit.",
+      "invalidType": "Only PNG, JPG, or WEBP images are allowed.",
+      "profile_picture_updated_success": "Profile picture updated successfully."
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "description": "Update your contact information here.",
+      "emailLabel": "Email",
+      "phoneLabel": "Mobile Number",
+      "notSet": "Not set",
+      "edit": "Edit",
+      "otpTitle": "Verify OTP",
+      "otpDescription": "Enter the OTP sent to {identifier}",
+      "otpButton": "Verify",
+      "dialog": {
+        "changeEmailTitle": "Change Email",
+        "changePhoneTitle": "Change Phone Number",
+        "newEmailLabel": "New Email",
+        "newEmailPlaceholder": "example@email.com",
+        "newPhoneLabel": "New Phone Number",
+        "newPhonePlaceholder": "+123456789",
+        "cancel": "Cancel",
+        "update": "Update"
+      },
+      "errors": {
+        "invalidEmail": "Enter a valid email",
+        "invalidPhone": "Invalid phone number"
+      },
+      "email_taken": "This email is already in use.",
+      "phone_taken": "This phone number is already in use.",
+      "same_email": "The new email matches your current email.",
+      "same_phone": "The new phone number matches your current phone number.",
+      "too_many_otp_requests": "Too many OTP requests. Please wait before trying again.",
+      "internal_error": "Something went wrong on our side. Please try again.",
+      "change_contact_success": "Contact information updated successfully.",
+      "change_contact_cancelled": "Contact change request cancelled.",
+      "validation_error": "Some fields are invalid. Please check your input and try again.",
+      "invalid_otp": "The OTP you entered is incorrect.",
+      "otp_expired": "The OTP has expired. Please request a new one.",
+      "unauthorized": "You are not authorized to perform this action.",
+      "temp_contact_mismatch": "The provided email or phone does not match the pending change request.",
+      "otp_sent": "OTP sent successfully.",
+      "failed_to_update_contact": "Failed to update contact. Please try again."
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "description": "Update your account password securely.",
+      "currentPasswordLabel": "Current Password",
+      "currentPasswordPlaceholder": "Enter current password",
+      "newPasswordLabel": "New Password",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Re-enter new password",
+      "updatePassword": "Update Password",
+      "required": "This field is required.",
+      "minLength": "Password must be at least {min} characters.",
+      "tooWeak": "Your password is too weak.",
+      "passwordMismatch": "Passwords do not match.",
+      "change_password_success": "Password updated successfully.",
+      "unauthorized": "Unauthorized. Please check your credentials and try again.",
+      "internal_error": "Something went wrong on our side. Please try again.",
+      "validation_error": "Invalid data provided. Please fix the errors and try again.",
+      "same_password": "New password cannot be the same as the current password.",
+      "invalid_current_password": "Current password is incorrect.",
+      "email_taken": "This email is already in use.",
+      "phone_taken": "This phone number is already in use.",
+      "too_many_otp_requests": "Too many OTP requests. Please wait before trying again.",
+      "failed_to_update_password": "Failed to update password. Please try again."
+    }
+  },
+  "AdminPage": {
+    "createUser": {
+      "title": "Create a new user",
+      "subtitle": "Add a new user to the system",
+      "cardTitle": "User Information",
+      "cardDescription": "Fill in the details to create a user",
+      "fields": {
+        "name": "Name",
+        "age": "Age",
+        "gender": "Gender",
+        "email": "Email",
+        "phone": "Phone",
+        "password": "Password",
+        "confirmPassword": "Confirm Password"
+      },
+
+      "placeholders": {
+        "name": "John Doe",
+        "age": "25",
+        "gender": "Select gender",
+        "email": "you@example.com",
+        "phone": "+1234567890",
+        "password": "Enter password",
+        "confirmPassword": "Re-enter password"
+      },
+      "toast": {
+        "create": "User created successfully",
+        "fetchError": "Failed to fetch users",
+        "createError": "Failed to create user",
+        "success": "User created successfully"
+      },
+
+      "recentUsers": {
+        "title": "Recently Added Users",
+        "description": "Users added in the last 7 days",
+        "empty": "No users found",
+        "age": "Age",
+        "gender": "Gender",
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "genderOptions": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "submit": "Create User",
+      "validation": {
+        "name": {
+          "min": "Name must be at least 2 characters",
+          "required": "Name is required"
+        },
+        "age": {
+          "min": "Age is required",
+          "integer": "Age must be a valid number",
+          "minValue": "Age must be at least 1",
+          "maxValue": "Age must be less than 150"
+        },
+        "gender": {
+          "invalid": "Gender is required",
+          "required": "Gender is required"
+        },
+        "email": {
+          "invalid": "Invalid email format",
+          "required": "Email is required"
+        },
+        "phone": {
+          "min": "Phone number must be at least 10 characters",
+          "required": "Phone number is required",
+          "invalid": "Invalid phone format"
+        },
+        "invalidEmail": "Invalid email format",
+        "invalidPhone": "Invalid phone format",
+        "emailOrPhoneRequired": "Email or phone is required"
+      }
+    },
+    "revokeUsers": {
+      "title": "Revoked Users",
+      "subtitle": "Filter and manage user access permissions",
+      "status": {
+        "revoked": "Revoked",
+        "verified": "Verified",
+        "pending": "Pending"
+      },
+      "labels": {
+        "editingUser": "Editing user:",
+        "saving": "Saving..."
+      },
+      "roleOptions": {
+        "admin": "Admin",
+        "patient": "Patient"
+      },
+      "noAccounts": "No accounts found in this category",
+      "tableHeaders": {
+        "role": "Role",
+        "gender": "Gender",
+        "verified": "Verified"
+      },
+      "actions": {
+        "revoke": "Revoke Access",
+        "activate": "Activate User",
+        "edit": "Edit"
+      },
+      "dialogs": {
+        "edit": {
+          "title": "Edit User",
+          "cancel": "Cancel",
+          "save": "Save Changes"
+        },
+        "revokeConfirmation": {
+          "title": "Revoke Access?",
+          "description": "This action will prevent {user} from logging in."
+        },
+        "activateConfirmation": {
+          "title": "Activate User?",
+          "description": "This action will allow {user} to log in."
+        }
+      }
+    },
+    "editUser": {
+      "title": "Edit User",
+      "subtitle": "Edit user information",
+      "cardTitle": "User Information",
+      "cardDescription": "Edit user information",
+      "fields": {
+        "name": "Name",
+        "age": "Age",
+        "gender": "Gender",
+        "email": "Email",
+        "phone": "Phone",
+        "password": "Password",
+        "confirmPassword": "Confirm Password"
+      },
+      "placeholders": {
+        "name": "John Doe",
+        "age": "25",
+        "gender": "Select gender",
+        "email": "you@example.com",
+        "phone": "+1234567890",
+        "password": "Enter password",
+        "confirmPassword": "Re-enter password"
+      },
+      "toast": {
+        "edit": "User edited successfully",
+        "fetchError": "Failed to fetch users",
+        "editError": "Failed to edit user",
+        "success": "User edited successfully"
+      },
+      "validation": {
+        "name": {
+          "min": "Name must be at least 2 characters",
+          "required": "Name is required"
+        },
+        "age": {
+          "min": "Age is required",
+          "integer": "Age must be a valid number",
+          "minValue": "Age must be at least 1",
+          "maxValue": "Age must be less than 150"
+        },
+        "gender": {
+          "invalid": "Gender is required",
+          "required": "Gender is required"
+        },
+        "email": { "required": "Email is required" },
+        "phone": { "required": "Phone is required" }
+      }
+    },
+    "users": {
+      "title": "User List",
+      "subtitle": "Manage and monitor all platform users in one place.",
+      "loading": "Loading users…",
+      "noUsers": {
+        "title": "No users found",
+        "description": "Try adjusting your filters or search."
+      },
+      "status": {
+        "revoked": "Revoked",
+        "verified": "Verified",
+        "pending": "Pending"
+      },
+      "labels": {
+        "role": "Role",
+        "gender": "Gender",
+        "verified": "Verified"
+      },
+      "yes": "Yes",
+      "no": "No",
+      "errors": {
+        "fetchUsers": "Failed to fetch users"
+      },
+      "verified": "Verified",
+      "unverified": "Unverified",
+      "revoked": "Revoked"
+    },
+    "filters": {
+      "searchPlaceholder": "Search directory...",
+      "labels": {
+        "role": "Role",
+        "gender": "Gender",
+        "verified": "Verified",
+        "access": "Access"
+      },
+      "options": {
+        "all": "All",
+        "patient": "Patient",
+        "admin": "Admin",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "verifiedOnly": "Verified Only",
+        "unverified": "Unverified",
+        "revoked": "Revoked",
+        "active": "Active"
+      },
+      "reset": "Reset"
+    },
+    "userTable": {
+      "noUsersFound": "No users found",
+      "user": "User",
+      "contact": "Contact",
+      "age": "Age",
+      "gender": "Gender",
+      "role": "Role",
+      "status": "Status",
+      "actions": "Actions",
+      "id": "ID",
+      "verified": "Verified",
+      "unverified": "Unverified",
+      "revoked": "Revoked"
+    },
+    "pagination": {
+      "pageInfo": "Page {currentPage} of {totalPages}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "toast": {
+      "fetchUsersError": "Failed to fetch users",
+      "fetchUsersErrorWithStatus": "Failed to fetch users: {status}",
+      "toggleUserError": "Failed to {action} user",
+      "userRevokedSuccess": "User revoked successfully",
+      "userActivatedSuccess": "User activated successfully",
+      "updateUserError": "Failed to update user",
+      "updateUserSuccess": "User updated successfully",
+      "createUserError": "Failed to create user",
+      "createUserSuccess": "User created successfully",
+      "authenticationRequired": "Authentication required"
+    },
+    "actions": {
+      "createUser": "Create User",
+      "cancel": "Cancel"
+    },
+    "confirmationDialog": {
+      "defaultTitle": "Confirmation",
+      "defaultDescription": "Are you sure you want to confirm this action?",
+      "defaultCancel": "Cancel",
+      "defaultConfirm": "Confirm"
+    }
+  }
+}

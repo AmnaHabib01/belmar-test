@@ -1,0 +1,21 @@
+stages:
+  - comment
+
+# -------------------- 1️⃣ Comment MR --------------------
+comment-on-mr:
+  stage: comment
+  image: curlimages/curl:latest
+  before_script: []
+  hooks:
+    pre_get_sources_script:
+      - git config --global url."https://${CI_DEPLOY_USER}:${CI_JOB_TOKEN}@${CI_SERVER_FQDN}".insteadOf "https://gitlab.devsoul.net"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+  script:
+    - echo "Adding comment to MR"
+    - |
+      curl --request POST \
+        --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+        --header "Content-Type: application/json" \
+        --data "{\"body\": \"@coderabbitai review\"}" \
+        "$CI_API_V4_URL/projects/$CI_PROJECT_ID/merge_requests/$CI_MERGE_REQUEST_IID/notes"
